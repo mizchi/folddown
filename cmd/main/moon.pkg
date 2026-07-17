@@ -1,0 +1,5 @@
+// import {
+//   "mizchi/folddown" @lib,
+// }
+
+pkgtype(kind: "executable")

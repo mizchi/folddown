@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check out Markdown dependency
+        run: |
+          git clone https://github.com/mizchi/markdown.mbt.git ../markdown.mbt
+          git -C ../markdown.mbt checkout cafa41ad327acc124407fd80cafff97ac88bb854
+      - name: Set up MoonBit
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+      - name: Check and test
+        run: |
+          moon fmt --check folddown.mbt folddown_test.mbt folddown_wbtest.mbt cmd/main
+          moon check --target js --package-path .
+          moon test --target js --package mizchi/folddown
