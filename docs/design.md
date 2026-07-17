@@ -173,9 +173,9 @@ dependency behind `normalize_markdown` before exposing Folddown-specific types.
 
 ## Development Dependency
 
-Folddown declares a registry dependency on `mizchi/markdown@0.6.5`. Until that
+Folddown declares a registry dependency on `mizchi/markdown@0.6.4`. Until that
 version is published, `moon.work` resolves it to the sibling checkout at
 `../markdown.mbt`. CI pins that checkout to
-`cafa41ad327acc124407fd80cafff97ac88bb854`. This is a prototype-only workspace
+`e3055d1589e9e3444fd7565198c48509234ac5af`. This is a prototype-only workspace
 constraint. Before a public Folddown release, publish that Markdown version and
 remove `moon.work`.

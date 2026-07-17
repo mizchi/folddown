@@ -26,7 +26,7 @@ reader selection, and render manifests are designed but not implemented yet.
 
 ## Development
 
-The prototype currently consumes the unreleased `mizchi/markdown` `0.6.5` from
+The prototype currently consumes the unreleased `mizchi/markdown` `0.6.4` from
 the sibling checkout at `../markdown.mbt`. Clone both repositories under the
 same parent directory, then run:
 
@@ -35,7 +35,7 @@ just
 ```
 
 `moon.work` resolves this local checkout during development. Once
-`mizchi/markdown@0.6.5` is published, the workspace can be removed and the
+`mizchi/markdown@0.6.4` is published, the workspace can be removed and the
 existing registry pin in `moon.mod` will resolve normally.
 
 ## Design

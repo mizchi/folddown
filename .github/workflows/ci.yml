@@ -16,7 +16,7 @@ jobs:
       - name: Check out Markdown dependency
         run: |
           git clone https://github.com/mizchi/markdown.mbt.git ../markdown.mbt
-          git -C ../markdown.mbt checkout cafa41ad327acc124407fd80cafff97ac88bb854
+          git -C ../markdown.mbt checkout e3055d1589e9e3444fd7565198c48509234ac5af
       - name: Set up MoonBit
         run: |
           curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash

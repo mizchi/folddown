@@ -3,7 +3,7 @@ name = "mizchi/folddown"
 version = "0.1.0"
 
 import {
-  "mizchi/markdown@0.6.5",
+  "mizchi/markdown@0.6.4",
 }
 
 readme = "README.mbt.md"
