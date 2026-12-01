@@ -16,7 +16,7 @@ jobs:
       - name: Check out Markdown dependency
         run: |
           git clone https://github.com/mizchi/markdown.mbt.git ../markdown.mbt
-          git -C ../markdown.mbt checkout e3055d1589e9e3444fd7565198c48509234ac5af
+          git -C ../markdown.mbt checkout 00e2e2ce0104e67ce481030d8627b7f9ff823edf
       - name: Set up MoonBit
         run: |
           curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
@@ -26,5 +26,5 @@ jobs:
       - name: Check and test
         run: |
           moon fmt --check folddown.mbt folddown_test.mbt folddown_wbtest.mbt cmd/main
-          moon check --target js --package-path .
+          moon check --target js
           moon test --target js --package mizchi/folddown
