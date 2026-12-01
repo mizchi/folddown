@@ -1,6 +1,6 @@
 name = "mizchi/folddown"
 
-version = "0.1.0"
+version = "0.1.1"
 
 import {
   "mizchi/markdown@0.8.5",
